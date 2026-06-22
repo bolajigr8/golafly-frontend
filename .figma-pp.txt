@@ -1,0 +1,790 @@
+import { imgSvg, imgSvg1, imgSvg2, imgSvg3, imgSvg4, imgSvg5, imgSvg6, imgSvg7, imgSvg8, imgSvg9, imgSvg10, imgSvg11, imgSvg12, imgSvg13 } from "./svg-dcj1c";
+const imgPpHeroBg = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/3bce01c41cc4fbb1b23d77fc892c57757b4ff96f.png";
+const imgImgDavidSanchez = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/4bcd024e1673d4623eaba5a0ee3c9c7006343024.png";
+const imgImgDavidSanchezPhoto1 = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/8e283b11082064bc2ccf4f96a52fa2845ea5c41d.png";
+const imgImgDavidSanchezPhoto2 = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/1611dae6ccf909656ff2fee22dcd86c54ec6e180.png";
+const imgImgDavidSanchezPhoto4 = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/c5119b69720514326526888ace65228f97707e1b.png";
+const imgImgHighlightReel = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/bdd30f187febe1c54a1878c631f7d68855bd6b2a.png";
+const imgPpRecruit = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/38d660192c5bf22b6d8099a417b961d79515d252.png";
+const imgLpFootBg = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/f0a42d752c8086e9be6b45641ffeb2e31cc642cc.png";
+const imgLpFootGrid = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/80f0d270a559b792b5b5bf890834121eb11d171f.png";
+const imgImgGolafly = "C:\Users\Administrator\Desktop\frontend\public\figma\player-profile/e7d6b5eaf461c860b002985a77796fa4564d7d52.png";
+
+export default function PlayerProfile() {
+  return (
+    <div className="bg-black relative size-full" data-node-id="254:21596" data-name="player-profile">
+      <div className="absolute h-[3433.575px] left-0 top-0 w-[1904.8px]" data-node-id="254:21597" data-name="app">
+        <div className="absolute bg-black h-[2681.95px] left-0 top-0 w-[1904.8px]" data-node-id="254:21598" data-name="pp-page">
+          <div className="absolute h-[480px] left-0 overflow-clip top-0 w-[1904.8px]" data-node-id="254:21599" data-name="pp-hero">
+            <div className="absolute h-[480px] left-0 top-0 w-[1904.8px]" data-node-id="254:21600" data-name="pp-hero__bg">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPpHeroBg} />
+            </div>
+            <div className="absolute h-[210.713px] left-0 top-[269.29px] w-[1904.8px]" data-node-id="254:21601" data-name="pp-hero__content">
+              <div className="absolute border-[#b7ff00] border-[2.4px] border-solid left-[410px] rounded-[18px] shadow-[0px_8px_32px_0px_rgba(0,0,0,0.6),0px_0px_60px_0px_rgba(183,255,0,0.15),0px_0px_24px_0px_rgba(183,255,0,0.45),0px_0px_0px_1px_rgba(183,255,0,0.5)] size-[120px] top-[50.71px]" data-node-id="254:21602" data-name="Img: David SÃ¡nchez">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[18px] size-full" src={imgImgDavidSanchez} />
+              </div>
+              <div className="absolute h-[170.713px] left-[562px] top-0 w-[720.625px]" data-node-id="254:21603" data-name="pp-hero__info">
+                <div className="absolute bg-[rgba(183,255,0,0.08)] border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid h-[30.4px] left-0 rounded-[999px] top-0 w-[291.2px]" data-node-id="254:21604" data-name="pp-hero__badge">
+                  <div className="absolute bg-[#b7ff00] left-[10px] rounded-[50px] size-[6px] top-[11.4px]" data-node-id="254:21605" data-name="span" />
+                  <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-[22px] text-[#b7ff00] text-[16px] top-[4px] tracking-[1.6px] whitespace-nowrap" data-node-id="254:21606">
+                    Golafly Verified Player
+                  </p>
+                </div>
+                <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[56px] left-0 text-[#f5f7f3] text-[56px] top-[77.91px] w-[740.225px]" data-node-id="254:21607">
+                  David SÃ¡nchez
+                </p>
+                <div className="absolute h-[28.8px] left-0 top-[141.91px] w-[720.625px]" data-node-id="254:21608" data-name="pp-hero__meta">
+                  <div className="absolute h-[16px] left-0 top-[6.4px] w-[114.463px]" data-node-id="254:21609" data-name="pp-hero__meta-item">
+                    <div className="absolute left-0 size-[14px] top-px" data-node-id="254:21610" data-name="svg">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg} />
+                    </div>
+                    <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-[19px] not-italic text-[#a6b0a3] text-[13px] top-0 whitespace-nowrap" data-node-id="254:21612">
+                      Centre Forward
+                    </p>
+                  </div>
+                  <div className="absolute bg-[rgba(245,247,243,0.12)] left-[130.46px] rounded-[50px] size-[3px] top-[12.9px]" data-node-id="254:21613" data-name="pp-hero__meta-sep" />
+                  <div className="absolute h-[16px] left-[149.46px] top-[6.4px] w-[127.925px]" data-node-id="254:21614" data-name="pp-hero__meta-item">
+                    <div className="absolute left-0 size-[14px] top-px" data-node-id="254:21615" data-name="svg">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg1} />
+                    </div>
+                    <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-[19px] not-italic text-[#a6b0a3] text-[13px] top-0 whitespace-nowrap" data-node-id="254:21618">
+                      FC Barcelona U19
+                    </p>
+                  </div>
+                  <div className="absolute bg-[rgba(245,247,243,0.12)] left-[293.39px] rounded-[50px] size-[3px] top-[12.9px]" data-node-id="254:21619" data-name="pp-hero__meta-sep" />
+                  <div className="absolute h-[16px] left-[312.39px] top-[6.4px] w-[99.988px]" data-node-id="254:21620" data-name="pp-hero__meta-item">
+                    <div className="absolute left-0 size-[14px] top-px" data-node-id="254:21621" data-name="svg">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg2} />
+                    </div>
+                    <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-[19px] not-italic text-[#a6b0a3] text-[13px] top-0 whitespace-nowrap" data-node-id="254:21624">
+                      17 yrs Â· Spain
+                    </p>
+                  </div>
+                  <div className="absolute bg-[rgba(245,247,243,0.12)] left-[428.38px] rounded-[50px] size-[3px] top-[12.9px]" data-node-id="254:21625" data-name="pp-hero__meta-sep" />
+                  <div className="absolute bg-[rgba(74,222,128,0.12)] border-[0.8px] border-[rgba(74,222,128,0.25)] border-solid h-[28.8px] left-[447.38px] rounded-[999px] top-0 w-[262.8px]" data-node-id="254:21626" data-name="pp-avail">
+                    <div className="absolute bg-[#4ade80] left-[12px] rounded-[50px] size-[6px] top-[10.6px]" data-node-id="254:21627" data-name="pp-avail__dot" />
+                    <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[24px] not-italic text-[#4ade80] text-[16px] top-[4px] tracking-[0.96px] whitespace-nowrap" data-node-id="254:21628">
+                      Open to Opportunities
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[80.4px] left-[1314.63px] top-[90.31px] w-[180.175px]" data-node-id="254:21629" data-name="pp-hero__actions">
+                <div className="absolute bg-[#b7ff00] drop-shadow-[0px_0px_6px_rgba(183,255,0,0.35),0px_0px_0px_rgba(183,255,0,0.4)] h-[34.4px] left-0 rounded-[999px] top-0 w-[180.175px]" data-node-id="254:21630" data-name="lp-btn">
+                  <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[83.5px] text-[11px] text-black text-center top-[10px] tracking-[1.76px] whitespace-nowrap" data-node-id="254:21631">
+                    Recruit This Player
+                  </p>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(245,247,243,0.2)] border-solid h-[36px] left-0 rounded-[999px] top-[44.4px] w-[180.175px]" data-node-id="254:21632" data-name="lp-btn">
+                  <div className="absolute left-[18px] size-[14px] top-[10.2px]" data-node-id="254:21633" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg3} />
+                  </div>
+                  <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[67px] text-[#f5f7f3] text-[11px] text-center top-[10px] tracking-[1.76px] whitespace-nowrap" data-node-id="254:21636">
+                    Contact
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute h-[2201.95px] left-[402.4px] top-[480px] w-[1100px]" data-node-id="254:21637" data-name="pp-layout">
+            <div className="absolute h-[2081.95px] left-[40px] top-[40px] w-[668px]" data-node-id="254:21638" data-name="pp-main">
+              <div className="absolute h-[447.6px] left-0 top-[13px] w-[668px]" data-node-id="254:21639" data-name="pp-section">
+                <div className="absolute h-[16.8px] left-0 top-0 w-[668px]" data-node-id="254:21640" data-name="pp-section-title">
+                  <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-0 text-[#a6b0a3] text-[13px] top-0 tracking-[1.04px] w-[161px]" data-node-id="254:21641">
+                    Player Attributes
+                  </p>
+                  <div className="absolute bg-[rgba(245,247,243,0.06)] h-px left-0 top-0 w-[519px]" data-node-id="254:21642" data-name="pseudo-after" />
+                </div>
+                <div className="absolute bg-[#050606] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[414.8px] left-0 overflow-clip rounded-[18px] top-[32.8px] w-[668px]" data-node-id="254:21643" data-name="pp-card">
+                  <div className="absolute h-[413.2px] left-0 top-0 w-[666.4px]" data-node-id="254:21644" data-name="pp-card__body">
+                    <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[171.6px] left-[20px] top-[20px] w-[626.4px]" data-node-id="254:21645" data-name="div">
+                      <div className="[word-break:break-word] absolute font-bold h-[75.2px] left-0 text-center top-[37.8px] w-[85.1px]" data-node-id="254:21646" data-name="div">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[56px] left-[52.35px] text-[#b7ff00] text-[56px] top-0 w-[104.7px]" data-node-id="254:21647">
+                          78
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[46.55px] not-italic text-[#6c7668] text-[16px] top-[56px] tracking-[1.6px] w-[93.1px]" data-node-id="254:21648">
+                          Overall
+                        </p>
+                      </div>
+                      <div className="absolute h-[150.8px] left-[105.1px] top-0 w-[521.3px]" data-node-id="254:21649" data-name="pp-radar">
+                        <div className="absolute h-[16.8px] left-0 top-0 w-[521.3px]" data-node-id="254:21650" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21651">
+                            Pace
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21652" data-name="pp-radar-row__track">
+                            <div className="absolute bg-[#b7ff00] h-[6px] left-0 rounded-[999px] top-0 w-[322.4px]" data-node-id="254:21653" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21654">
+                            85
+                          </p>
+                        </div>
+                        <div className="absolute h-[16.8px] left-0 top-[26.8px] w-[521.3px]" data-node-id="254:21655" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21656">
+                            Shooting
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21657" data-name="pp-radar-row__track">
+                            <div className="absolute bg-[#5bc8ff] h-[6px] left-0 rounded-[999px] top-0 w-[295.85px]" data-node-id="254:21658" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21659">
+                            78
+                          </p>
+                        </div>
+                        <div className="absolute h-[16.8px] left-0 top-[53.6px] w-[521.3px]" data-node-id="254:21660" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21661">
+                            Passing
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21662" data-name="pp-radar-row__track">
+                            <div className="absolute bg-[#4ade80] h-[6px] left-0 rounded-[999px] top-0 w-[273.087px]" data-node-id="254:21663" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21664">
+                            72
+                          </p>
+                        </div>
+                        <div className="absolute h-[16.8px] left-0 top-[80.4px] w-[521.3px]" data-node-id="254:21665" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21666">
+                            Dribbling
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21667" data-name="pp-radar-row__track">
+                            <div className="absolute bg-[#b7ff00] h-[6px] left-0 rounded-[999px] top-0 w-[311.025px]" data-node-id="254:21668" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21669">
+                            82
+                          </p>
+                        </div>
+                        <div className="absolute h-[16.8px] left-0 top-[107.2px] w-[521.3px]" data-node-id="254:21670" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21671">
+                            Defending
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21672" data-name="pp-radar-row__track">
+                            <div className="absolute bg-[#6c7668] h-[6px] left-0 rounded-[999px] top-0 w-[113.787px]" data-node-id="254:21673" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21674">
+                            30
+                          </p>
+                        </div>
+                        <div className="absolute h-[16.8px] left-0 top-[134px] w-[521.3px]" data-node-id="254:21675" data-name="pp-radar-row">
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#a6b0a3] text-[12px] top-[0.8px] w-[98px]" data-node-id="254:21676">
+                            Physicality
+                          </p>
+                          <div className="absolute bg-[#121513] h-[6px] left-[102px] overflow-clip rounded-[999px] top-[5.4px] w-[379.3px]" data-node-id="254:21677" data-name="pp-radar-row__track">
+                            <div className="absolute h-[6px] left-0 rounded-[999px] top-0 w-[246.538px]" data-node-id="254:21678" data-name="pp-radar-row__fill" />
+                          </div>
+                          <p className="-translate-x-full [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[529.3px] text-[#f5f7f3] text-[13px] text-right top-0 w-[36px]" data-node-id="254:21679">
+                            65
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] absolute font-bold h-[181.6px] left-[20px] text-center top-[211.6px] w-[626.4px]" data-node-id="254:21680" data-name="pp-stats-grid">
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-0 rounded-[12px] top-0 w-[200.8px]" data-node-id="254:21681" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#b7ff00] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21682">
+                          85
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21683">
+                          Pace
+                        </p>
+                      </div>
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-[212.8px] rounded-[12px] top-0 w-[200.8px]" data-node-id="254:21684" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#5bc8ff] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21685">
+                          78
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21686">
+                          Shooting
+                        </p>
+                      </div>
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-[425.6px] rounded-[12px] top-0 w-[200.8px]" data-node-id="254:21687" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#4ade80] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21688">
+                          72
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21689">
+                          Passing
+                        </p>
+                      </div>
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-0 rounded-[12px] top-[96.8px] w-[200.8px]" data-node-id="254:21690" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#b7ff00] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21691">
+                          82
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21692">
+                          Dribbling
+                        </p>
+                      </div>
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-[212.8px] rounded-[12px] top-[96.8px] w-[200.8px]" data-node-id="254:21693" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#a6b0a3] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21694">
+                          30
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21695">
+                          Defending
+                        </p>
+                      </div>
+                      <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[84.8px] left-[425.6px] rounded-[12px] top-[96.8px] w-[200.8px]" data-node-id="254:21696" data-name="pp-stat">
+                        <p className="-translate-x-1/2 absolute font-['Space_Grotesk:Bold'] leading-[32px] left-[105.2px] text-[#f5f7f3] text-[32px] top-[14px] w-[182.4px]" data-node-id="254:21697">
+                          65
+                        </p>
+                        <p className="-translate-x-1/2 absolute font-['Inter:Bold'] leading-[1.2] left-[103.6px] not-italic text-[#6c7668] text-[16px] top-[50px] tracking-[1.6px] w-[179.2px]" data-node-id="254:21698">
+                          Physicality
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[200.8px] left-0 top-[500.6px] w-[668px]" data-node-id="254:21699" data-name="pp-section">
+                <div className="absolute h-[16.8px] left-0 top-0 w-[668px]" data-node-id="254:21700" data-name="pp-section-title">
+                  <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-0 text-[#a6b0a3] text-[13px] top-0 tracking-[1.04px] w-[67.25px]" data-node-id="254:21701">
+                    About
+                  </p>
+                  <div className="absolute bg-[rgba(245,247,243,0.06)] h-px left-0 top-0 w-[612.75px]" data-node-id="254:21702" data-name="pseudo-after" />
+                </div>
+                <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[28px] left-0 not-italic text-[#d9ded6] text-[16px] top-[32.8px] w-[676px]" data-node-id="254:21703">{`David is a dynamic centre-forward with exceptional acceleration and technical ability off both feet. Developed through FC Barcelona's renowned La MasÃ­a academy system, he combines intelligent movement in the penalty area with a clinical finishing touch. His reading of the game and ability to hold up play make him a complete modern striker. David is currently seeking international trial opportunities to accelerate his professional development.`}</p>
+              </div>
+              <div className="absolute h-[360.8px] left-0 top-[741.4px] w-[668px]" data-node-id="254:21704" data-name="pp-section">
+                <div className="absolute h-[16.8px] left-0 top-0 w-[668px]" data-node-id="254:21705" data-name="pp-section-title">
+                  <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-0 text-[#a6b0a3] text-[13px] top-0 tracking-[1.04px] w-[75px]" data-node-id="254:21706">
+                    Photos
+                  </p>
+                  <div className="absolute bg-[rgba(245,247,243,0.06)] h-px left-0 top-0 w-[605px]" data-node-id="254:21707" data-name="pseudo-after" />
+                </div>
+                <div className="absolute h-[328px] left-0 overflow-clip rounded-[18px] top-[32.8px] w-[668px]" data-node-id="254:21708" data-name="pp-gallery">
+                  <div className="absolute h-[328px] left-0 overflow-clip top-0 w-[326px]" data-node-id="254:21709" data-name="pp-gallery__item">
+                    <div className="absolute h-[328px] left-0 top-0 w-[326px]" data-node-id="254:21710" data-name="Img: David SÃ¡nchez photo 1">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgDavidSanchezPhoto1} />
+                    </div>
+                  </div>
+                  <div className="absolute h-[160px] left-[334px] overflow-clip top-0 w-[163px]" data-node-id="254:21711" data-name="pp-gallery__item">
+                    <div className="absolute h-[160px] left-0 top-0 w-[163px]" data-node-id="254:21712" data-name="Img: David SÃ¡nchez photo 2">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgDavidSanchezPhoto2} />
+                    </div>
+                  </div>
+                  <div className="absolute h-[160px] left-[505px] overflow-clip top-0 w-[163px]" data-node-id="254:21713" data-name="pp-gallery__item">
+                    <div className="absolute h-[160px] left-0 top-0 w-[163px]" data-node-id="254:21714" data-name="Img: David SÃ¡nchez photo 3" />
+                  </div>
+                  <div className="absolute h-[160px] left-[334px] overflow-clip top-[168px] w-[163px]" data-node-id="254:21715" data-name="pp-gallery__item">
+                    <div className="absolute h-[160px] left-0 top-0 w-[163px]" data-node-id="254:21716" data-name="Img: David SÃ¡nchez photo 4">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgDavidSanchezPhoto4} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[408.55px] left-0 top-[1142.2px] w-[668px]" data-node-id="254:21717" data-name="pp-section">
+                <div className="absolute h-[16.8px] left-0 top-0 w-[668px]" data-node-id="254:21718" data-name="pp-section-title">
+                  <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-0 text-[#a6b0a3] text-[13px] top-0 tracking-[1.04px] w-[102.475px]" data-node-id="254:21719">
+                    Highlights
+                  </p>
+                  <div className="absolute bg-[rgba(245,247,243,0.06)] h-px left-0 top-0 w-[577.525px]" data-node-id="254:21720" data-name="pseudo-after" />
+                </div>
+                <div className="absolute bg-[#0b0d0c] h-[375.75px] left-0 overflow-clip rounded-[18px] top-[32.8px] w-[668px]" data-node-id="254:21721" data-name="pp-video">
+                  <div className="absolute h-[375.75px] left-0 top-0 w-[668px]" data-node-id="254:21722" data-name="Img: Highlight reel">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgHighlightReel} />
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[451.2px] left-0 top-[1590.75px] w-[668px]" data-node-id="254:21723" data-name="pp-section">
+                <div className="absolute h-[16.8px] left-0 top-0 w-[668px]" data-node-id="254:21724" data-name="pp-section-title">
+                  <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-0 text-[#a6b0a3] text-[13px] top-0 tracking-[1.04px] w-[136.925px]" data-node-id="254:21725">
+                    Career History
+                  </p>
+                  <div className="absolute bg-[rgba(245,247,243,0.06)] h-px left-0 top-0 w-[543.075px]" data-node-id="254:21726" data-name="pseudo-after" />
+                </div>
+                <div className="absolute bg-[#050606] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[418.4px] left-0 overflow-clip rounded-[18px] top-[32.8px] w-[668px]" data-node-id="254:21727" data-name="pp-card">
+                  <div className="absolute h-[416.8px] left-0 top-0 w-[666.4px]" data-node-id="254:21728" data-name="pp-card__body">
+                    <div className="absolute h-[376.8px] left-[20px] top-[20px] w-[626.4px]" data-node-id="254:21729" data-name="pp-career">
+                      <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[95.6px] left-0 top-0 w-[626.4px]" data-node-id="254:21730" data-name="pp-career-item">
+                        <div className="absolute h-[62.8px] left-0 top-[16px] w-[80px]" data-node-id="254:21731" data-name="pp-career-year">
+                          <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-0 text-[#6c7668] text-[16px] top-[3px] w-[65.6px]" data-node-id="254:21732">
+                            2024 â€“ Now
+                          </p>
+                        </div>
+                        <div className="absolute h-[62.8px] left-[96px] top-[16px] w-[530.4px]" data-node-id="254:21733" data-name="div">
+                          <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-0 not-italic text-[#f5f7f3] text-[14px] top-0 w-[538.4px]" data-node-id="254:21734">
+                            FC Barcelona U19
+                          </p>
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#6c7668] text-[12px] top-[18.8px] w-[538.4px]" data-node-id="254:21735">
+                            Division de Honor Juvenil Â· 12 goals, 7 assists in 22 apps
+                          </p>
+                          <div className="absolute bg-[rgba(183,255,0,0.08)] border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid h-[24.8px] left-0 rounded-[999px] top-[38px] w-[101.488px]" data-node-id="254:21736" data-name="pp-career-badge">
+                            <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[8px] not-italic text-[#b7ff00] text-[16px] top-[2px] tracking-[0.96px] whitespace-nowrap" data-node-id="254:21737">
+                              Current
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[94px] left-0 top-[95.6px] w-[626.4px]" data-node-id="254:21738" data-name="pp-career-item">
+                        <div className="absolute h-[61.2px] left-0 top-[16px] w-[80px]" data-node-id="254:21739" data-name="pp-career-year">
+                          <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-0 text-[#6c7668] text-[16px] top-[3px] w-[65.6px]" data-node-id="254:21740">
+                            2022 â€“ 2024
+                          </p>
+                        </div>
+                        <div className="absolute h-[61.2px] left-[96px] top-[16px] w-[530.4px]" data-node-id="254:21741" data-name="div">
+                          <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-0 not-italic text-[#f5f7f3] text-[14px] top-0 w-[538.4px]" data-node-id="254:21742">
+                            FC Barcelona U17
+                          </p>
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#6c7668] text-[12px] top-[18.8px] w-[538.4px]" data-node-id="254:21743">
+                            18 goals in 35 appearances
+                          </p>
+                          <div className="absolute bg-[#121513] h-[23.2px] left-0 rounded-[999px] top-[38px] w-[89.125px]" data-node-id="254:21744" data-name="pp-career-badge">
+                            <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[8px] not-italic text-[#6c7668] text-[16px] top-[2px] tracking-[0.96px] whitespace-nowrap" data-node-id="254:21745">
+                              Former
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[94px] left-0 top-[189.6px] w-[626.4px]" data-node-id="254:21746" data-name="pp-career-item">
+                        <div className="absolute h-[61.2px] left-0 top-[16px] w-[80px]" data-node-id="254:21747" data-name="pp-career-year">
+                          <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-0 text-[#6c7668] text-[16px] top-[3px] w-[65.6px]" data-node-id="254:21748">
+                            2020 â€“ 2022
+                          </p>
+                        </div>
+                        <div className="absolute h-[61.2px] left-[96px] top-[16px] w-[530.4px]" data-node-id="254:21749" data-name="div">
+                          <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-0 not-italic text-[#f5f7f3] text-[14px] top-0 w-[538.4px]" data-node-id="254:21750">
+                            FC Barcelona U15
+                          </p>
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#6c7668] text-[12px] top-[18.8px] w-[538.4px]" data-node-id="254:21751">
+                            Copa del Rey Juvenil finalist
+                          </p>
+                          <div className="absolute bg-[#121513] h-[23.2px] left-0 rounded-[999px] top-[38px] w-[89.125px]" data-node-id="254:21752" data-name="pp-career-badge">
+                            <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[8px] not-italic text-[#6c7668] text-[16px] top-[2px] tracking-[0.96px] whitespace-nowrap" data-node-id="254:21753">
+                              Former
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="absolute h-[93.2px] left-0 top-[283.6px] w-[626.4px]" data-node-id="254:21754" data-name="pp-career-item">
+                        <div className="absolute h-[61.2px] left-0 top-[16px] w-[80px]" data-node-id="254:21755" data-name="pp-career-year">
+                          <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-0 text-[#6c7668] text-[16px] top-[3px] w-[65.6px]" data-node-id="254:21756">
+                            2018 â€“ 2020
+                          </p>
+                        </div>
+                        <div className="absolute h-[61.2px] left-[96px] top-[16px] w-[530.4px]" data-node-id="254:21757" data-name="div">
+                          <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-0 not-italic text-[#f5f7f3] text-[14px] top-0 w-[538.4px]" data-node-id="254:21758">{`CF L'Hospitalet Youth`}</p>
+                          <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#6c7668] text-[12px] top-[18.8px] w-[538.4px]" data-node-id="254:21759">
+                            Regional champion, top scorer
+                          </p>
+                          <div className="absolute bg-[#121513] h-[23.2px] left-0 rounded-[999px] top-[38px] w-[89.125px]" data-node-id="254:21760" data-name="pp-career-badge">
+                            <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[8px] not-italic text-[#6c7668] text-[16px] top-[2px] tracking-[0.96px] whitespace-nowrap" data-node-id="254:21761">
+                              Former
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[1080.8px] left-[740px] top-[40px] w-[320px]" data-node-id="254:21762" data-name="pp-sidebar">
+              <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid h-[252px] left-0 rounded-[18px] top-0 w-[320px]" data-node-id="254:21763" data-name="pp-recruit">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[18px] size-full" src={imgPpRecruit} />
+                <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[163.2px] text-[#f5f7f3] text-[18px] text-center top-[42px] w-[278.4px]" data-node-id="254:21764">
+                  Interested in David?
+                </p>
+                <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[18px] left-[163.2px] not-italic text-[#6c7668] text-[12px] text-center top-[77.2px] w-[278.4px]" data-node-id="254:21765">
+                  Request a trial, arrange a meeting, or receive his full scouting report.
+                </p>
+                <div className="absolute bg-[#b7ff00] h-[43.6px] left-[24px] rounded-[12px] top-[133.2px] w-[270.4px]" data-node-id="254:21766" data-name="pp-recruit__btn">
+                  <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[135.52px] text-[14px] text-black text-center top-[13px] whitespace-nowrap" data-node-id="254:21767">
+                    Recruit This Player
+                  </p>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(245,247,243,0.12)] border-solid h-[39.6px] left-[24px] rounded-[12px] top-[186.8px] w-[270.4px]" data-node-id="254:21768" data-name="pp-recruit__secondary">
+                  <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[1.2] left-[134.89px] not-italic text-[#a6b0a3] text-[13px] text-center top-[11px] whitespace-nowrap" data-node-id="254:21769">
+                    Request Full Report
+                  </p>
+                </div>
+              </div>
+              <div className="[word-break:break-word] absolute bg-[#050606] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[360.4px] leading-[1.2] left-0 not-italic rounded-[18px] top-[272px] w-[320px]" data-node-id="254:21770" data-name="pp-info-card">
+                <p className="absolute font-['Inter:Bold'] font-bold left-[20px] text-[#a6b0a3] text-[12px] top-[32px] tracking-[0.72px] w-[286.4px]" data-node-id="254:21771">
+                  Player Information
+                </p>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[61.2px] w-[278.4px]" data-node-id="254:21772" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[85px]" data-node-id="254:21773">
+                    Date of Birth
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[180.81px] text-[#f5f7f3] top-[9px] w-[105.588px]" data-node-id="254:21774">
+                    March 14, 2008
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[96px] w-[278.4px]" data-node-id="254:21775" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[32.525px]" data-node-id="254:21776">
+                    Age
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[227.14px] text-[#f5f7f3] top-[9px] w-[59.263px]" data-node-id="254:21777">
+                    17 years
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[130.8px] w-[278.4px]" data-node-id="254:21778" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[73.388px]" data-node-id="254:21779">
+                    Nationality
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[242.88px] text-[#f5f7f3] top-[9px] w-[43.525px]" data-node-id="254:21780">
+                    Spain
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[165.6px] w-[278.4px]" data-node-id="254:21781" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[48.313px]" data-node-id="254:21782">
+                    Height
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[233.45px] text-[#f5f7f3] top-[9px] w-[52.95px]" data-node-id="254:21783">
+                    180 cm
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[200.4px] w-[278.4px]" data-node-id="254:21784" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[50.8px]" data-node-id="254:21785">
+                    Weight
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[243.24px] text-[#f5f7f3] top-[9px] w-[43.163px]" data-node-id="254:21786">
+                    68 kg
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[235.2px] w-[278.4px]" data-node-id="254:21787" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[96.55px]" data-node-id="254:21788">
+                    Preferred Foot
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[245.82px] text-[#f5f7f3] top-[9px] w-[40.575px]" data-node-id="254:21789">
+                    Right
+                  </p>
+                </div>
+                <div className="absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] left-[20px] text-[13px] top-[270px] w-[278.4px]" data-node-id="254:21790" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[74.388px]" data-node-id="254:21791">
+                    Jersey No.
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[261.71px] text-[#f5f7f3] top-[9px] w-[24.688px]" data-node-id="254:21792">
+                    #9
+                  </p>
+                </div>
+                <div className="absolute h-[34px] left-[20px] text-[13px] top-[304.8px] w-[278.4px]" data-node-id="254:21793" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[46.763px]" data-node-id="254:21794">
+                    Status
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[221.36px] text-[#b7ff00] top-[9px] w-[65.038px]" data-node-id="254:21795">
+                    Available
+                  </p>
+                </div>
+              </div>
+              <div className="absolute bg-[#050606] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[152.4px] left-0 rounded-[18px] top-[652.4px] w-[320px]" data-node-id="254:21796" data-name="pp-info-card">
+                <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[20px] not-italic text-[#a6b0a3] text-[12px] top-[32px] tracking-[0.72px] w-[286.4px]" data-node-id="254:21797">
+                  Positions
+                </p>
+                <div className="absolute h-[69.6px] left-[20px] top-[61.2px] w-[278.4px]" data-node-id="254:21798" data-name="div">
+                  <div className="absolute bg-[rgba(183,255,0,0.08)] border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid h-[28.8px] left-0 rounded-[999px] top-[4px] w-[120.412px]" data-node-id="254:21799" data-name="span">
+                    <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[14px] not-italic text-[#b7ff00] text-[12px] top-[6px] whitespace-nowrap" data-node-id="254:21800">
+                      Centre Forward
+                    </p>
+                  </div>
+                  <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.12)] border-solid h-[28.8px] left-[128.41px] rounded-[999px] top-[4px] w-[85.188px]" data-node-id="254:21801" data-name="span">
+                    <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[1.2] left-[14px] not-italic text-[#a6b0a3] text-[12px] top-[6px] whitespace-nowrap" data-node-id="254:21802">
+                      Left Wing
+                    </p>
+                  </div>
+                  <div className="absolute bg-[#0b0d0c] border-[0.8px] border-[rgba(245,247,243,0.12)] border-solid h-[28.8px] left-0 rounded-[999px] top-[40.8px] w-[92.912px]" data-node-id="254:21803" data-name="span">
+                    <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[1.2] left-[14px] not-italic text-[#a6b0a3] text-[12px] top-[6px] whitespace-nowrap" data-node-id="254:21804">
+                      Right Wing
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute bg-[#050606] border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[256px] left-0 rounded-[18px] top-[824.8px] w-[320px]" data-node-id="254:21805" data-name="pp-info-card">
+                <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold leading-[1.2] left-[20px] not-italic text-[#a6b0a3] text-[12px] top-[32px] tracking-[0.72px] w-[286.4px]" data-node-id="254:21806">
+                  2024/25 Season
+                </p>
+                <div className="[word-break:break-word] absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] leading-[1.2] left-[20px] not-italic text-[13px] top-[61.2px] w-[278.4px]" data-node-id="254:21807" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[89.638px]" data-node-id="254:21808">
+                    Appearances
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[262.2px] text-[#f5f7f3] top-[9px] w-[24.2px]" data-node-id="254:21809">
+                    22
+                  </p>
+                </div>
+                <div className="[word-break:break-word] absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] leading-[1.2] left-[20px] not-italic text-[13px] top-[96px] w-[278.4px]" data-node-id="254:21810" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[42.938px]" data-node-id="254:21811">
+                    Goals
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[264.8px] text-[#b7ff00] top-[9px] w-[21.6px]" data-node-id="254:21812">
+                    12
+                  </p>
+                </div>
+                <div className="[word-break:break-word] absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] leading-[1.2] left-[20px] not-italic text-[13px] top-[130.8px] w-[278.4px]" data-node-id="254:21813" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[51.7px]" data-node-id="254:21814">
+                    Assists
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[270.9px] text-[#b7ff00] top-[9px] w-[15.5px]" data-node-id="254:21815">
+                    7
+                  </p>
+                </div>
+                <div className="[word-break:break-word] absolute border-[rgba(245,247,243,0.06)] border-b-[0.8px] border-solid h-[34.8px] leading-[1.2] left-[20px] not-italic text-[13px] top-[165.6px] w-[278.4px]" data-node-id="254:21816" data-name="pp-info-row">
+                  <p className="absolute font-['Inter:Regular'] font-normal left-0 text-[#6c7668] top-[9px] w-[77.513px]" data-node-id="254:21817">
+                    Mins / Goal
+                  </p>
+                  <p className="absolute font-['Inter:Semi_Bold'] font-semibold left-[230.64px] text-[#f5f7f3] top-[9px] w-[55.763px]" data-node-id="254:21818">
+                    155 min
+                  </p>
+                </div>
+                <div className="absolute h-[34px] left-[20px] top-[200.4px] w-[278.4px]" data-node-id="254:21819" data-name="pp-info-row">
+                  <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-0 not-italic text-[#6c7668] text-[13px] top-[9px] w-[46.663px]" data-node-id="254:21820">
+                    Rating
+                  </p>
+                  <div className="absolute h-[16px] left-[245.41px] top-[9px] w-[32.987px]" data-node-id="254:21821" data-name="pp-info-row__val">
+                    <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[1.2] left-0 not-italic text-[#f5f7f3] text-[13px] top-0 w-[25.988px]" data-node-id="254:21822">
+                      7.8
+                    </p>
+                    <div className="absolute left-[21.99px] size-[11px] top-[2.5px]" data-node-id="254:21823" data-name="span">
+                      <div className="absolute left-0 size-[11px] top-0" data-node-id="254:21824" data-name="svg">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg4} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute border-[rgba(183,255,0,0.2)] border-solid border-t-[0.8px] h-[751.625px] left-0 overflow-clip shadow-[0px_-1px_0px_0px_rgba(183,255,0,0.04)] top-[2681.95px] w-[1904.8px]" data-node-id="254:21826" data-name="lp-foot">
+          <div aria-hidden className="absolute bg-black inset-0 pointer-events-none" />
+          <div className="absolute h-[750.825px] left-0 top-0 w-[1904.8px]" data-node-id="254:21827" data-name="lp-foot__bg">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLpFootBg} />
+          </div>
+          <div className="absolute h-[750.825px] left-0 top-0 w-[1904.8px]" data-node-id="254:21828" data-name="lp-foot__grid">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLpFootGrid} />
+          </div>
+          <div className="absolute border-[rgba(183,255,0,0.08)] border-b-[0.8px] border-solid h-[184.825px] left-[312.4px] top-[80px] w-[1280px]" data-node-id="254:21829" data-name="lp-foot__connect">
+            <div className="absolute h-[132.025px] left-0 top-0 w-[367.7px]" data-node-id="254:21830" data-name="lp-foot__newsletter-copy">
+              <div className="absolute h-[14.4px] left-0 top-0 w-[146.45px]" data-node-id="254:21831" data-name="lp-eyebrow">
+                <div className="absolute bg-[#b7ff00] left-0 rounded-[50px] shadow-[0px_0px_8px_0px_rgba(183,255,0,0.55)] size-[6px] top-[4.2px]" data-node-id="254:21832" data-name="dot" />
+                <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-[14px] text-[#b7ff00] text-[11px] top-0 tracking-[2.86px] whitespace-nowrap" data-node-id="254:21833">
+                  Stay Connected
+                </p>
+              </div>
+              <div className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[0] left-0 text-[#f5f7f3] text-[26px] top-[22.4px] tracking-[-0.13px] w-[376.8px]" data-node-id="254:21834">
+                <p className="leading-[29.12px] mb-0">Exclusive trial windows,</p>
+                <p className="leading-[29.12px]">{`offers & football insights.`}</p>
+              </div>
+              <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[21.7px] left-0 not-italic text-[#a6b0a3] text-[14px] top-[88.63px] w-[308.288px]" data-node-id="254:21835">
+                Join 2,400+ players, coaches, and brands receiving our monthly briefing.
+              </p>
+            </div>
+            <div className="absolute h-[131.1px] left-[880px] top-[0.93px] w-[400px]" data-node-id="254:21836" data-name="lp-foot__newsletter-form">
+              <p className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-[183.51px] text-[#a6b0a3] text-[11px] top-[11px] tracking-[2.42px] w-[224.488px]" data-node-id="254:21837">
+                Get the Golafly briefing
+              </p>
+              <div className="absolute bg-[rgba(18,21,19,0.75)] border-[0.8px] border-[rgba(183,255,0,0.2)] border-solid h-[48px] left-0 rounded-[999px] top-[35.4px] w-[400px]" data-node-id="254:21838" data-name="lp-foot__sub">
+                <div className="absolute h-[18.8px] left-[22px] overflow-clip top-[13.8px] w-[260.188px]" data-node-id="254:21839" data-name="Email address">
+                  <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.2] left-[2px] not-italic text-[#6c7668] text-[14px] top-px whitespace-nowrap" data-node-id="254:21840">
+                    you@email.com
+                  </p>
+                </div>
+                <div className="absolute bg-[#b7ff00] drop-shadow-[0px_0px_6px_rgba(183,255,0,0.35),0px_0px_0px_rgba(183,255,0,0.4)] h-[34.4px] left-[282.19px] rounded-[999px] top-[6px] w-[110.213px]" data-node-id="254:21841" data-name="lp-btn">
+                  <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[52px] text-[11px] text-black text-center top-[10px] tracking-[1.76px] whitespace-nowrap" data-node-id="254:21842">
+                    Subscribe
+                  </p>
+                </div>
+              </div>
+              <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[21.7px] left-[188.7px] not-italic text-[#6c7668] text-[14px] top-[109.4px] w-[219.3px]" data-node-id="254:21843">
+                No spam. Unsubscribe anytime.
+              </p>
+            </div>
+          </div>
+          <div className="absolute h-[303.6px] left-[312.4px] top-[328.82px] w-[1280px]" data-node-id="254:21844" data-name="lp-foot__main">
+            <div className="absolute h-[303.6px] left-0 top-0 w-[301.763px]" data-node-id="254:21845" data-name="lp-foot__brand">
+              <div className="absolute left-0 opacity-90 size-[96px] top-0" data-node-id="254:21846" data-name="Img: Golafly">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgGolafly} />
+              </div>
+              <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[21.7px] left-0 not-italic text-[#a6b0a3] text-[14px] top-[112px] w-[255.288px]" data-node-id="254:21847">
+                Global football development, tourism, and sports marketing. Connecting talent, brands, and fans to real opportunities worldwide.
+              </p>
+              <div className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal h-[34.8px] leading-[1.2] left-0 text-[#6c7668] text-[11px] top-[214.8px] tracking-[1.32px] w-[301.763px]" data-node-id="254:21848" data-name="lp-foot__contact">
+                <p className="absolute left-0 top-0 w-[309.763px]" data-node-id="254:21849">
+                  contact@golafly.com
+                </p>
+                <p className="absolute left-0 top-[20.4px] w-[309.763px]" data-node-id="254:21850">
+                  +1 123 466 7899
+                </p>
+              </div>
+              <div className="absolute h-[34px] left-0 top-[269.6px] w-[301.763px]" data-node-id="254:21851" data-name="lp-social">
+                <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid left-0 rounded-[8px] size-[34px] top-0" data-node-id="254:21852" data-name="Instagram">
+                  <div className="absolute left-[8.2px] size-[16px] top-[8.2px]" data-node-id="254:21853" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg5} />
+                  </div>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid left-[42px] rounded-[8px] size-[34px] top-0" data-node-id="254:21857" data-name="LinkedIn">
+                  <div className="absolute left-[8.2px] size-[16px] top-[8.2px]" data-node-id="254:21858" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg6} />
+                  </div>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid left-[84px] rounded-[8px] size-[34px] top-0" data-node-id="254:21860" data-name="X (Twitter)">
+                  <div className="absolute left-[8.7px] size-[15px] top-[8.7px]" data-node-id="254:21861" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg7} />
+                  </div>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid left-[126px] rounded-[8px] size-[34px] top-0" data-node-id="254:21863" data-name="WhatsApp">
+                  <div className="absolute left-[8.2px] size-[16px] top-[8.2px]" data-node-id="254:21864" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg8} />
+                  </div>
+                </div>
+                <div className="absolute border-[0.8px] border-[rgba(183,255,0,0.12)] border-solid left-[168px] rounded-[8px] size-[34px] top-0" data-node-id="254:21866" data-name="TikTok">
+                  <div className="absolute h-[16px] left-[8.7px] top-[8.2px] w-[15px]" data-node-id="254:21867" data-name="svg">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg9} />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute font-normal h-[303.6px] leading-[1.2] left-[329.76px] text-[#a6b0a3] top-0 w-[167.637px]" data-node-id="254:21869" data-name="lp-foot__col">
+              <p className="absolute font-['JetBrains_Mono:Regular'] left-0 text-[11px] top-0 tracking-[2.42px] w-[175.637px]" data-node-id="254:21870">
+                Program
+              </p>
+              <div className="absolute font-['Inter:Regular'] h-[73.6px] left-0 not-italic text-[13px] top-[24.4px] w-[167.637px]" data-node-id="254:21871" data-name="List">
+                <p className="absolute left-0 top-0 w-[175.637px]" data-node-id="254:21872">
+                  Football Tourism
+                </p>
+                <p className="absolute left-0 top-[27.2px] w-[175.637px]" data-node-id="254:21873">
+                  Sports Marketing
+                </p>
+                <p className="absolute left-0 top-[54.4px] w-[175.637px]" data-node-id="254:21874">
+                  Player Management
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute font-normal h-[303.6px] leading-[1.2] left-[525.4px] text-[#a6b0a3] top-0 w-[167.65px]" data-node-id="254:21875" data-name="lp-foot__col">
+              <p className="absolute font-['JetBrains_Mono:Regular'] left-0 text-[11px] top-0 tracking-[2.42px] w-[175.65px]" data-node-id="254:21876">
+                Tourism
+              </p>
+              <div className="absolute font-['Inter:Regular'] h-[73.6px] left-0 not-italic text-[13px] top-[24.4px] w-[167.65px]" data-node-id="254:21877" data-name="List">
+                <p className="absolute left-0 top-0 w-[175.65px]" data-node-id="254:21878">{`Trials & Showcase`}</p>
+                <p className="absolute left-0 top-[27.2px] w-[175.65px]" data-node-id="254:21879">
+                  Match-day Experience
+                </p>
+                <p className="absolute left-0 top-[54.4px] w-[175.65px]" data-node-id="254:21880">
+                  Iconic Football Venues
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute font-normal h-[303.6px] leading-[1.2] left-[721.05px] text-[#a6b0a3] top-0 w-[167.65px]" data-node-id="254:21881" data-name="lp-foot__col">
+              <p className="absolute font-['JetBrains_Mono:Regular'] left-0 text-[11px] top-0 tracking-[2.42px] w-[175.65px]" data-node-id="254:21882">
+                Company
+              </p>
+              <div className="absolute font-['Inter:Regular'] h-[100.8px] left-0 not-italic text-[13px] top-[24.4px] w-[167.65px]" data-node-id="254:21883" data-name="List">
+                <p className="absolute left-0 top-0 w-[175.65px]" data-node-id="254:21884">
+                  About Us
+                </p>
+                <p className="absolute left-0 top-[27.2px] w-[175.65px]" data-node-id="254:21885">
+                  Blog
+                </p>
+                <p className="absolute left-0 top-[54.4px] w-[175.65px]" data-node-id="254:21886">
+                  FAQ
+                </p>
+                <p className="absolute left-0 top-[81.6px] w-[175.65px]" data-node-id="254:21887">
+                  Careers
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute font-normal h-[303.6px] leading-[1.2] left-[916.7px] text-[#a6b0a3] top-0 w-[167.65px]" data-node-id="254:21888" data-name="lp-foot__col">
+              <p className="absolute font-['JetBrains_Mono:Regular'] left-0 text-[11px] top-0 tracking-[2.42px] w-[175.65px]" data-node-id="254:21889">
+                Legal
+              </p>
+              <div className="absolute font-['Inter:Regular'] h-[73.6px] left-0 not-italic text-[13px] top-[24.4px] w-[167.65px]" data-node-id="254:21890" data-name="List">
+                <p className="absolute left-0 top-0 w-[175.65px]" data-node-id="254:21891">{`Terms & Conditions`}</p>
+                <p className="absolute left-0 top-[27.2px] w-[175.65px]" data-node-id="254:21892">
+                  Privacy Policy
+                </p>
+                <p className="absolute left-0 top-[54.4px] w-[175.65px]" data-node-id="254:21893">
+                  Refund Policy
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute font-normal h-[303.6px] left-[1112.35px] top-0 w-[167.637px]" data-node-id="254:21894" data-name="lp-foot__col">
+              <p className="absolute font-['JetBrains_Mono:Regular'] leading-[1.2] left-0 text-[#a6b0a3] text-[11px] top-0 tracking-[2.42px] w-[175.637px]" data-node-id="254:21895">
+                Offices
+              </p>
+              <div className="absolute font-['Inter:Regular'] leading-[0] left-0 not-italic text-[0px] text-black top-[26.4px] w-[175.637px]" data-node-id="254:21896">
+                <p className="font-['Inter:Bold'] font-bold leading-[20.4px] mb-0 text-[#f5f7f3] text-[12px]">London</p>
+                <p className="leading-[20.4px] mb-0 text-[#a6b0a3] text-[12px]">128 City Road Â· EC1V 2NX</p>
+                <p className="leading-[20.4px] text-[#a6b0a3] text-[12px]">United Kingdom</p>
+              </div>
+              <div className="absolute font-['Inter:Regular'] leading-[0] left-0 not-italic text-[0px] text-black top-[99.6px] w-[175.637px]" data-node-id="254:21897">
+                <p className="font-['Inter:Bold'] font-bold leading-[20.4px] mb-0 text-[#f5f7f3] text-[12px]">Barcelona</p>
+                <p className="leading-[20.4px] mb-0 text-[#a6b0a3] text-[12px]">C/ Cal Ciso 69 Â· 08038</p>
+                <p className="leading-[20.4px] text-[#a6b0a3] text-[12px]">Spain</p>
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] absolute border-[rgba(183,255,0,0.08)] border-solid border-t-[0.8px] font-['JetBrains_Mono:Regular'] font-normal h-[38.4px] leading-[1.2] left-[312.4px] text-[#6c7668] text-[10px] top-[680.43px] tracking-[1.4px] w-[1280px]" data-node-id="254:21898" data-name="lp-foot__base">
+            <p className="absolute left-0 top-[24px] w-[304px]" data-node-id="254:21899">
+              Â© 2026 Golafly Ltd. All rights reserved.
+            </p>
+            <p className="absolute left-[858.2px] top-[24px] w-[429.8px]" data-node-id="254:21900">
+              FIFA Licensed Â· Ethical Representation Â· Transparent Fees
+            </p>
+          </div>
+          <div className="absolute inset-0 pointer-events-none rounded-[inherit] shadow-[inset_0px_1px_60px_0px_rgba(183,255,0,0.04)]" />
+        </div>
+        <div className="absolute backdrop-blur-[9px] bg-[rgba(11,13,12,0.6)] border-[0.8px] border-[rgba(245,247,243,0.08)] border-solid h-[69.6px] left-[20px] rounded-[999px] top-[16px] w-[1864.8px]" data-node-id="254:21901" data-name="lp-nav">
+          <div className="absolute left-[16px] size-[52px] top-[8px]" data-node-id="254:21902" data-name="lp-nav__brand">
+            <div className="absolute left-0 size-[52px] top-0" data-node-id="254:21903" data-name="Img: Golafly">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImgGolafly} />
+            </div>
+          </div>
+          <div className="[word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal h-[14px] leading-[1.2] left-[92px] text-[#a6b0a3] text-[10px] top-[27px] tracking-[2.2px] w-[410.8px]" data-node-id="254:21904" data-name="lp-nav__links">
+            <p className="absolute left-0 top-0 w-[40.8px]" data-node-id="254:21905">
+              Home
+            </p>
+            <p className="absolute left-[164.4px] top-0 w-[57.2px]" data-node-id="254:21906">
+              Offers
+            </p>
+            <p className="absolute left-[237.6px] top-0 w-[81.8px]" data-node-id="254:21907">
+              Academies
+            </p>
+          </div>
+          <div className="absolute h-[34.4px] left-[1485.41px] top-[16.8px] w-[363.788px]" data-node-id="254:21908" data-name="lp-nav__right">
+            <div className="absolute h-[32px] left-0 top-[1.2px] w-[104px]" data-node-id="254:21909" data-name="lp-nav__socials">
+              <div className="absolute left-0 rounded-[8px] size-[32px] top-0" data-node-id="254:21910" data-name="Instagram">
+                <div className="absolute left-[8px] size-[16px] top-[8px]" data-node-id="254:21911" data-name="svg">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg5} />
+                </div>
+              </div>
+              <div className="absolute left-[36px] rounded-[8px] size-[32px] top-0" data-node-id="254:21915" data-name="LinkedIn">
+                <div className="absolute left-[8px] size-[16px] top-[8px]" data-node-id="254:21916" data-name="svg">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg6} />
+                </div>
+              </div>
+              <div className="absolute left-[72px] rounded-[8px] size-[32px] top-0" data-node-id="254:21918" data-name="X (Twitter)">
+                <div className="absolute left-[8.5px] size-[15px] top-[8.5px]" data-node-id="254:21919" data-name="svg">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg7} />
+                </div>
+              </div>
+            </div>
+            <div className="absolute border-[0.8px] border-[rgba(245,247,243,0.06)] border-solid h-[31.6px] left-[114px] rounded-[999px] top-[1.4px] w-[62.8px]" data-node-id="254:21921" data-name="Language">
+              <div className="absolute left-[12px] size-[16px] top-[7px]" data-node-id="254:21922" data-name="svg">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg10} />
+              </div>
+              <p className="-translate-x-1/2 [word-break:break-word] absolute font-['JetBrains_Mono:Regular'] font-normal leading-[1.2] left-[41px] text-[#a6b0a3] text-[10px] text-center top-[8.2px] tracking-[1.6px] whitespace-nowrap" data-node-id="254:21925">
+                EN
+              </p>
+            </div>
+            <div className="absolute border-[0.8px] border-[rgba(245,247,243,0.12)] border-solid left-[186.8px] overflow-clip rounded-[999px] size-[34px] top-[0.2px]" data-node-id="254:21926" data-name="Switch to light mode">
+              <div className="absolute left-0 size-[32.4px] top-0" data-node-id="254:21927" data-name="gf-theme-toggle__icon">
+                <div className="absolute left-[8.2px] size-[16px] top-[8.2px]" data-node-id="254:21928" data-name="svg">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg11} />
+                </div>
+              </div>
+              <div className="absolute flex items-center justify-center left-[32.2px] size-[32px] top-[-31.8px]">
+                <div className="-rotate-90 flex-none">
+                  <div className="relative size-[32px]" data-node-id="254:21938" data-name="gf-theme-toggle__icon">
+                    <div className="absolute left-[4.1px] size-[8px] top-[4.1px]" data-node-id="254:21939" data-name="svg">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg12} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute bg-[#b7ff00] drop-shadow-[0px_0px_6px_rgba(183,255,0,0.35),0px_0px_0px_rgba(183,255,0,0.4)] h-[34.4px] left-[230.8px] rounded-[999px] top-0 w-[132.988px]" data-node-id="254:21941" data-name="lp-btn">
+              <p className="[word-break:break-word] absolute font-['Space_Grotesk:Bold'] font-bold leading-[1.2] left-[18px] text-[11px] text-black top-[10px] tracking-[1.76px] whitespace-nowrap" data-node-id="254:21942">
+                Apply Now
+              </p>
+              <div className="absolute left-[100.99px] size-[14px] top-[10.2px]" data-node-id="254:21943" data-name="svg">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg13} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,23 @@
+.next/types/validator.ts(105,39): error TS2307: Cannot find module '../../app/(landing-page)/academy/[slug]/page.js' or its corresponding type declarations.
+components/dashboard/offers/applications-tab.tsx(41,42): error TS2339: Property 'data' does not exist on type 'Application[]'.
+components/dashboard/offers/applications-tab.tsx(42,44): error TS7006: Parameter 'app' implicitly has an 'any' type.
+components/dashboard/offers/applications-tab.tsx(49,39): error TS7006: Parameter 'row' implicitly has an 'any' type.
+components/dashboard/offers/applications-tab.tsx(96,34): error TS7006: Parameter 'f' implicitly has an 'any' type.
+components/dashboard/offers/categories-tab.tsx(12,24): error TS2307: Cannot find module '@/components/ui/switch' or its corresponding type declarations.
+components/dashboard/offers/categories-tab.tsx(29,38): error TS2339: Property 'data' does not exist on type 'OfferCategory[]'.
+components/dashboard/offers/categories-tab.tsx(39,36): error TS7006: Parameter 'cat' implicitly has an 'any' type.
+components/dashboard/offers/offer-form-sheet.tsx(12,24): error TS2307: Cannot find module '@/components/ui/switch' or its corresponding type declarations.
+components/dashboard/offers/offer-form-sheet.tsx(25,38): error TS2339: Property 'data' does not exist on type 'OfferCategory[]'.
+components/dashboard/offers/offer-form-sheet.tsx(42,5): error TS2322: Type 'Resolver<{ offer_category_id: unknown; title: string; slug: string; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; country_code?: string | null | undefined; ... 5 more ...; image?: File | undefined; }, any, { ...; }>' is not assignable to type 'Resolver<{ offer_category_id: number; title: string; slug: string; status: boolean; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; ... 5 more ...; image?: File | undefined; }, any, { ...; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ offer_category_id: number; title: string; slug: string; status: boolean; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; ... 5 more ...; image?: File | undefined; }>' is not assignable to type 'ResolverOptions<{ offer_category_id: unknown; title: string; slug: string; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; country_code?: string | null | undefined; ... 5 more ...; image?: File | undefined; }>'.
+      Type 'unknown' is not assignable to type 'number'.
+components/dashboard/offers/offer-form-sheet.tsx(118,50): error TS2345: Argument of type '(data: OfferFormValues) => void' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ offer_category_id: number; title: string; slug: string; status: boolean; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; ... 5 more ...; image?: File | undefined; }'.
+      Type 'FieldValues' is missing the following properties from type '{ offer_category_id: number; title: string; slug: string; status: boolean; description?: string | null | undefined; badges?: string[] | undefined; season_label?: string | null | undefined; ... 5 more ...; image?: File | undefined; }': offer_category_id, title, slug, status
+components/dashboard/offers/offer-form-sheet.tsx(129,34): error TS7006: Parameter 'c' implicitly has an 'any' type.
+components/dashboard/offers/overview.tsx(58,30): error TS2339: Property 'data' does not exist on type 'Offer[]'.
+components/dashboard/offers/overview.tsx(59,40): error TS7006: Parameter 'o' implicitly has an 'any' type.
+components/dashboard/offers/overview.tsx(64,41): error TS7006: Parameter 'row' implicitly has an 'any' type.
+components/dashboard/offers/overview.tsx(168,27): error TS2339: Property 'data' does not exist on type 'Offer[]'.
